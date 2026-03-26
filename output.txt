@@ -1,0 +1,195 @@
+╭───────────────────────── 🚀 Crew Execution Started ──────────────────────────╮
+│                                                                              │
+│  Crew Execution Started                                                      │
+│  Name:                                                                       │
+│  crew                                                                        │
+│  ID:                                                                         │
+│  9417f8f5-d345-48dc-a8e5-abc7219c8572                                        │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 📋 Task Started ───────────────────────────────╮
+│                                                                              │
+│  Task Started                                                                │
+│  Name: Problem: Analyze market trends for travel destinations in 2025.       │
+│  Provide final list of top 10 popular destinations and how to promote them.  │
+│                                                                              │
+│  Topic focus: Travel Destinations 2025 for Gen-Z                             │
+│                                                                              │
+│  Research and summarize the most relevant travel destination and activity    │
+│  trends for 2025, including where demand is rising, which experiences are    │
+│  growing (e.g., food tourism, outdoor/adventure, wellness,                   │
+│  events/festivals, digital nomad trends), and what Gen-Z sentiment looks     │
+│  like (what excites them, common concerns, and what they trust). Provide a   │
+│  structured list of candidate destinations and activities with brief         │
+│  rationale.                                                                  │
+│  ID: e94403e9-cd84-4723-907b-0ae153efe5b9                                    │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Market Researcher                                                    │
+│                                                                              │
+│  Task: Problem: Analyze market trends for travel destinations in 2025.       │
+│  Provide final list of top 10 popular destinations and how to promote them.  │
+│                                                                              │
+│  Topic focus: Travel Destinations 2025 for Gen-Z                             │
+│                                                                              │
+│  Research and summarize the most relevant travel destination and activity    │
+│  trends for 2025, including where demand is rising, which experiences are    │
+│  growing (e.g., food tourism, outdoor/adventure, wellness,                   │
+│  events/festivals, digital nomad trends), and what Gen-Z sentiment looks     │
+│  like (what excites them, common concerns, and what they trust). Provide a   │
+│  structured list of candidate destinations and activities with brief         │
+│  rationale.                                                                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────── ❌ LLM Error ────────────────────────────────╮
+│                                                                              │
+│  LLM Call Failed                                                             │
+│  Error: litellm.BadRequestError: OpenAIException - Authentication Fails,     │
+│  Your api key: ****here is invalid                                           │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 📋 Task Failure ───────────────────────────────╮
+│                                                                              │
+│  Task Failed                                                                 │
+│  Name:                                                                       │
+│  Problem: Analyze market trends for travel destinations in 2025. Provide     │
+│  final list of top 10 popular destinations and how to promote them.          │
+│                                                                              │
+│  Topic focus: Travel Destinations 2025 for Gen-Z                             │
+│                                                                              │
+│  Research and summarize the most relevant travel destination and activity    │
+│  trends for 2025, including where demand is rising, which experiences are    │
+│  growing (e.g., food tourism, outdoor/adventure, wellness,                   │
+│  events/festivals, digital nomad trends), and what Gen-Z sentiment looks     │
+│  like (what excites them, common concerns, and what they trust). Provide a   │
+│  structured list of candidate destinations and activities with brief         │
+│  rationale.                                                                  │
+│  Agent:                                                                      │
+│  Market Researcher                                                           │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────── Crew Failure ────────────────────────────────╮
+│                                                                              │
+│  Crew Execution Failed                                                       │
+│  Name:                                                                       │
+│  crew                                                                        │
+│  ID:                                                                         │
+│  9417f8f5-d345-48dc-a8e5-abc7219c8572                                        │
+│                                                                              │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+
+=== ERROR TRACEBACK ===
+╭─────────────────────────────── Tracing Status ───────────────────────────────╮
+│                                                                              │
+│  Info: Tracing is disabled.                                                  │
+│                                                                              │
+│  To enable tracing, do any one of these:                                     │
+│  • Set tracing=True in your Crew/Flow code                                   │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file               │
+│  • Run: crewai traces enable                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Traceback (most recent call last):
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/llms/openai/openai.py", line 725, in completion
+    raise e
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/llms/openai/openai.py", line 653, in completion
+    ) = self.make_sync_openai_chat_completion_request(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/litellm_core_utils/logging_utils.py", line 149, in sync_wrapper
+    result = func(*args, **kwargs)
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/llms/openai/openai.py", line 471, in make_sync_openai_chat_completion_request
+    raise e
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/llms/openai/openai.py", line 453, in make_sync_openai_chat_completion_request
+    raw_response = openai_client.chat.completions.with_raw_response.create(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/openai/_legacy_response.py", line 364, in wrapped
+    return cast(LegacyAPIResponse[R], func(*args, **kwargs))
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/openai/_utils/_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 925, in create
+    return self._post(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/openai/_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/openai/_base_client.py", line 1037, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Authentication Fails, Your api key: ****here is invalid', 'type': 'authentication_error', 'param': None, 'code': 'invalid_request_error'}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/main.py", line 1969, in completion
+    raise e
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/main.py", line 1942, in completion
+    response = openai_chat_completions.completion(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/llms/openai/openai.py", line 736, in completion
+    raise OpenAIError(
+litellm.llms.openai.common_utils.OpenAIError: Error code: 401 - {'error': {'message': 'Authentication Fails, Your api key: ****here is invalid', 'type': 'authentication_error', 'param': None, 'code': 'invalid_request_error'}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/jessicatamin/Desktop/HKU/IIMT3688/Assignment 3/crew.py", line 171, in main
+    result = crew.kickoff(inputs=inputs)  # type: ignore[call-arg]
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/crew.py", line 743, in kickoff
+    result = self._run_sequential_process()
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/crew.py", line 1150, in _run_sequential_process
+    return self._execute_tasks(self.tasks)
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/crew.py", line 1236, in _execute_tasks
+    task_output = task.execute_sync(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/task.py", line 499, in execute_sync
+    return self._execute_core(agent, context, tools)
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/task.py", line 740, in _execute_core
+    raise e  # Re-raise the exception after emitting the event
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/task.py", line 671, in _execute_core
+    result = agent.execute_task(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/agent/core.py", line 481, in execute_task
+    raise e
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/agent/core.py", line 459, in execute_task
+    result = self._execute_without_timeout(task_prompt, task)
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/agent/core.py", line 568, in _execute_without_timeout
+    return self.agent_executor.invoke(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/agents/crew_agent_executor.py", line 207, in invoke
+    formatted_answer = self._invoke_loop()
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/agents/crew_agent_executor.py", line 308, in _invoke_loop
+    return self._invoke_loop_react()
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/agents/crew_agent_executor.py", line 429, in _invoke_loop_react
+    raise e
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/agents/crew_agent_executor.py", line 337, in _invoke_loop_react
+    answer = get_llm_response(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/utilities/agent_utils.py", line 372, in get_llm_response
+    raise e
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/utilities/agent_utils.py", line 362, in get_llm_response
+    answer = llm.call(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/llm.py", line 1719, in call
+    result = self._handle_non_streaming_response(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/crewai/llm.py", line 1169, in _handle_non_streaming_response
+    response = litellm.completion(**params)
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/utils.py", line 1332, in wrapper
+    raise e
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/utils.py", line 1207, in wrapper
+    result = original_function(*args, **kwargs)
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/main.py", line 3430, in completion
+    raise exception_type(
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2301, in exception_type
+    raise e
+  File "/Users/jessicatamin/opt/anaconda3/envs/crewai310/lib/python3.10/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 391, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: OpenAIException - Authentication Fails, Your api key: ****here is invalid
+
+
+
+=== FINAL RESULT ===
+
+CREW EXECUTION ERROR: BadRequestError: litellm.BadRequestError: OpenAIException - Authentication Fails, Your api key: ****here is invalid
